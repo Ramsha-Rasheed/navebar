@@ -1,0 +1,101 @@
+body{
+    background-color: rgb(216, 225, 233);
+}
+.navbar01{
+    border: 2px solid black;
+    background-color: black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-left: 100px ;
+    width: 1350px;
+    position: relative;
+    left: 30px;
+    top: 100px;
+    
+}
+ul{
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: 620px;
+    bottom: 568px;
+    gap: 40px;
+    color: whitesmoke;
+}
+button{
+    position: absolute;
+    left: 1290px;
+    border: 2px solid rgb(55, 127, 156);
+    background-color:rgb(55, 127, 156) ;
+    bottom:580px ;
+    border-radius: 20px;
+    height: 25px;
+    width: 90px;
+}
+.navbar02{
+    border: 2px solid black;
+    background-color: black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-right: 100px ;
+    width: 1350px;
+    text-align: end;
+    position: relative;
+    left: 30px;
+    top: 250px;
+    
+}
+.items{
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: 100px;
+    bottom: 355px;
+    gap: 40px;
+    color: whitesmoke;
+}
+.one{
+    position: absolute;
+    left: 400px;
+    border: 2px solid rgb(55, 127, 156);
+    background-color:rgb(55, 127, 156) ;
+    bottom:370px ;
+    border-radius: 20px;
+    height: 25px;
+    width: 90px;
+}
+.navbar03{
+    border: 2px solid black;
+    background-color: black;
+    box-shadow: 10px 10px 10px rgb(84, 82, 82);
+    color: whitesmoke;
+    font-family: arial;
+    padding-right: 100px ;
+    padding-left: 100px;
+    width: 1250px;
+    position: relative;
+    left: 30px;
+    top: 400px;
+    
+}
+.items01{
+    display: flex;
+    list-style: none;
+    position: absolute;
+    left: 980px;
+    bottom: 146px;
+    gap: 40px;
+    color: whitesmoke;
+}
+.two{
+    position: absolute;
+    left: 1290px;
+    border: 2px solid rgb(55, 127, 156);
+    background-color:rgb(55, 127, 156) ;
+    bottom:155px ;
+    border-radius: 20px;
+    height: 25px;
+    width: 90px;
+}
